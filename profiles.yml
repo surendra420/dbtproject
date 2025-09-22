@@ -1,0 +1,78 @@
+dbtproject1:
+  outputs:
+    dev:
+      account: GXTXCJW-GX54994
+      database: STAGING_DB
+      password: Surendra@123456789
+      role: ACCOUNTADMIN
+      schema: STAGING_SCHEMA
+      threads: 3
+      type: snowflake
+      user: SURENDRA423
+      warehouse: COMPUTE_WH
+  target: dev
+mm:
+  outputs:
+    dev:
+      account: AESRPKW.QD80115
+      database: MM_DB
+      password: Surendra@123
+      role: TRANSFORM
+      schema: MM_SCHEMA
+      threads: 1
+      type: snowflake
+      user: dbt
+      warehouse: COMPUTE_WH
+  target: dev
+myproject:
+  outputs:
+    dev:
+      account: AESRPKW.QD80115
+      database: MM_DB
+      password: Surendra@123--451149 --681907
+      role: TRANSFORM
+      schema: MM_SCHEMA
+      threads: 1
+      type: snowflake
+      user: dbt
+      warehouse: compute_wh
+  target: dev
+myproject1:
+  outputs:
+    dev:
+      account: AESRPKW.QD80115
+      database: MM_DB
+      password: Surendra@123
+      role: TRANSFORM
+      schema: MM_SCHEMA
+      threads: 1
+      type: snowflake
+      user: dbt
+      warehouse: compute_wh
+  target: dev
+myproject2:
+  outputs:
+    dev:
+      account: AESRPKW-QD80115
+      database: MM_DB
+      password: Surendra@123
+      role: TRANSFORM
+      schema: MM_SRC_SCHEMA
+      threads: 1
+      type: snowflake
+      user: dbt
+      warehouse: COMPUTE_WH
+  target: dev
+testing1:
+  outputs:
+    dev:
+      account: AESRPKW-QD80115
+      database: MM_DB
+      password: Surendra@123
+      role: TRANSFORM
+      schema: RAW
+      threads: 1
+      type: snowflake
+      user: dbt
+      warehouse: COMPUTE_WH
+  target: dev
